@@ -1,4 +1,12 @@
 Behaviours
+**0 Align to opposite sides of table when starting on the same side**
+
+**PRE-CONDITION:** 
+ - Both robots start on the same side of the table
+ - each robot finds the other robot when it scans for objects.
+
+**POST-CONDITION:**  
+ - The leader and the other robot are on opposite sides of the table.
 
 1 **LookForTable** : There are no pre-conditions for this
 behaviour. The post-conditions are
