@@ -1,6 +1,6 @@
 Behaviours
 
-1 LookForTable : There are no pre-conditions for this
+1 **LookForTable** : There are no pre-conditions for this
 behaviour. The post-conditions are
 - the robot has stopped.
 - the robot is either facing the table or has not found
@@ -11,7 +11,7 @@ of the table so that it will be well positioned later to
 assess which side of the table is the longest by simply
 looking left and right.
 
-2 GoToTable : The pre-condition is that the table is
+2 **GoToTable** : The pre-condition is that the table is
 in the eld of view of the robot. The post-condition is
 the corner of the table is in the central bottom region of
 the eld of view. That is, the robot is close to a corner
@@ -21,14 +21,14 @@ the longest, the robot performs a walk sideways (like a
 crab) to position itself at the middle of the longest side
 of the table.
 
-3 PositionToCentreOfTableSide : The pre-
+3 **PositionToCentreOfTableSide** : The pre-
 condition is that the robot is standing close to a corner
 of the table. The post-condition is that the robot is
 standing close to the middle of the long side of the
 table.
 The robot is now in a position to put its arms under the table and lift it.
 
-4 GoToOppositeSideOfTable : The pre-conditions
+4 **GoToOppositeSideOfTable** : The pre-conditions
 are
 - the table is in the eld of view of the robot.
 - Robot 1 is positioned at a long side of the table.
@@ -44,7 +44,7 @@ The MoveTable behaviour is essentially the same for
 Robot 1 and Robot 2 apart from the signalling part as
 Robot 1 orchestrates the motion.
 
-5 MoveTable : The pre-condition is that the robot is
+5 **MoveTable** : The pre-condition is that the robot is
 standing at the long side of the table opposite to the
 other robot. The post-condition is the table has been
 moved sideways by a predened distance.
