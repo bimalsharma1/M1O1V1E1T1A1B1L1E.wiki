@@ -9,6 +9,10 @@ Behaviours
 **POST-CONDITION:**  
  - The leader and the other robot are on opposite sides of the table.
 
+**Description**
+
+The other robot waits for the READY TO MOVE signal from the leader. The leader sends the READY TO MOVE signal when it has align close to the edge of the table. Upon receiving this message, the other robot navigates to the opposite side of the leader to the other side of the table. 
+
 1 **LookForTable** : There are no pre-conditions for this
 behaviour. The post-conditions are
 - the robot has stopped.
