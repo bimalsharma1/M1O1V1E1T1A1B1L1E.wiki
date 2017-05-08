@@ -14,25 +14,25 @@ Behaviours
 The two robots look around until they find the table. Once the table is found, each robot calculates its distance to the table. The robot closest to the table becomes the leader. Once the leader has been selected, the robot that is not the leader looks around for the position of the leader by looking left, right and spinning around.
 The other robot waits for the READY TO MOVE signal from the leader to move to the other side of the table. The leader sends the READY TO MOVE signal when it has aligned close to the edge of the table. Upon receiving this message, the other robot navigates to the opposite side of the leader to the other side of the table. 
 
-2. **LookForTable** : There are no pre-conditions for this behaviour. The post-conditions are
+**2. LookForTable** : There are no pre-conditions for this behaviour. The post-conditions are
 - the robot has stopped.
 - the robot is either facing the table or has not found the table within the set time limit.
 
 If the previous behaviour was successful, the robot can approach the table. The robot aims at the nearest corner of the table so that it will be well positioned later to assess which side of the table is the longest by simply looking left and right.
 
-3. **GoToTable** : The pre-condition is that the table is in the field of view of the robot. The post-condition is the corner of the table is in the central bottom region of the field of view. That is, the robot is close to a corner of the table.
+**3. GoToTable** : The pre-condition is that the table is in the field of view of the robot. The post-condition is the corner of the table is in the central bottom region of the field of view. That is, the robot is close to a corner of the table.
 
 After determining which side adjacent to the corner is the longest, the robot performs a walk sideways (like a crab) to position itself at the middle of the longest side of the table.
 
-4. **PositionToCentreOfTableSide** : The pre-condition is that the robot is standing close to a corner of the table. The post-condition is that the robot is standing close to the middle of the long side of the table. The robot is now in a position to put its arms under the table and lift it.
+**4. PositionToCentreOfTableSide** : The pre-condition is that the robot is standing close to a corner of the table. The post-condition is that the robot is standing close to the middle of the long side of the table. The robot is now in a position to put its arms under the table and lift it.
 
-5. **GoToOppositeSideOfTable** : The pre-conditions are
+**5. GoToOppositeSideOfTable** : The pre-conditions are
 - the table is in the eld of view of the robot.
 - Robot 1 is positioned at a long side of the table.
 
 The post-condition is Robot 2 is positioned opposite to Robot 1 across the table. Robot 2 can detect whether Robot 1 stands behind the table by checking whether the image blob of the table is connected. When Robot 2 arrives at its target position opposite to Robot 1, it sends a signal to Robot 1. Once the signal is received, Robot 1 can initiate the simultaneous movement of the two robots. The MoveTable behaviour is essentially the same for Robot 1 and Robot 2 apart from the signalling part as Robot 1 orchestrates the motion.
 
-6. **MoveTable** : The pre-condition is that the robot is standing at the long side of the table opposite to the other robot. The post-condition is the table has been moved sideways by a predened distance. The behaviour MoveTable relies on the repeated iteration of five other behaviours. These behaviours are PositionToCentreOfTableSide, PrepareToMoveTable, LiftTable, SmallStepSideWays and LandTable. A synchronised version of the behaviours of Section 3.1 is used in this scenario. 
+**6. MoveTable** : The pre-condition is that the robot is standing at the long side of the table opposite to the other robot. The post-condition is the table has been moved sideways by a predened distance. The behaviour MoveTable relies on the repeated iteration of five other behaviours. These behaviours are PositionToCentreOfTableSide, PrepareToMoveTable, LiftTable, SmallStepSideWays and LandTable. A synchronised version of the behaviours of Section 3.1 is used in this scenario. 
 
-The new behaviour is PrepareToMoveTable : The pre-condition is that the robots are positioned at the centre of the opposite long sides of the table. The post-condition is the protocol handshake has been completed. In particular, both
+**7. The new behaviour is PrepareToMoveTable : The pre-condition is that the robots are positioned at the centre of the opposite long sides of the table. The post-condition is the protocol handshake has been completed. In particular, both
 robots have sent and received a ReadyToLift message.
