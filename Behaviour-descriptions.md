@@ -1,9 +1,28 @@
 Behaviours
-
-**1. Align to opposite sides of table when starting on the same side**
+**A. TeamBehaviour
 
 **PRE-CONDITION:** 
- - Both robots start on the same side of the table
+- A handshake is made between the two robots. Each robot sends a message of its existence to the other robot
+
+
+**POST-CONDITION:** 
+- A leader is elected. The leader is the robot that is closest to the table
+
+**DESCRIPTION**
+
+** MoveAwayFromObject
+
+**PRE-CONDITION:** 
+- Obstacle object exists
+
+**POST-CONDITION:** 
+- Robot has move away from obstacle
+
+
+**1. AlignToOtherSideOfTable**
+
+**PRE-CONDITION:** 
+ - Both robots are on the same side of the table
  - each robot finds the other robot when it scans for objects. Each robot stores whether the other robot was seen on the left, right or centre.
 
 **POST-CONDITION:**  
