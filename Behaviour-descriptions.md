@@ -1,14 +1,18 @@
 Behaviours
-**A. TeamBehaviour
+
+**A. TeamBehaviour **
 
 **PRE-CONDITION:** 
-- A handshake is made between the two robots. Each robot sends a message of its existence to the other robot
+- 
 
 
 **POST-CONDITION:** 
-- A leader is elected. The leader is the robot that is closest to the table
+- A leader is elected. 
 
 **DESCRIPTION**
+
+A handshake is made between the two robots. Each robot sends a message of its existence to the other robot. The robot that is closest to the table is elected the leader. The second robot that is not the leader moves away from the table and the leader. The leader aligns itself to the table and and then sends a signal to the other robot. The other robot aligns itself to the opposite side after receiving the signal. 
+
 
 ** MoveAwayFromObject
 
