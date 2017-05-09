@@ -55,5 +55,5 @@ The post-condition is Robot 2 is positioned opposite to Robot 1 across the table
 
 **6. MoveTable** : The pre-condition is that the robot is standing at the long side of the table opposite to the other robot. The post-condition is the table has been moved sideways by a predened distance. The behaviour MoveTable relies on the repeated iteration of five other behaviours. These behaviours are PositionToCentreOfTableSide, PrepareToMoveTable, LiftTable, SmallStepSideWays and LandTable. A synchronised version of the behaviours of Section 3.1 is used in this scenario. 
 
-**7. The new behaviour is PrepareToMoveTable** : The pre-condition is that the robots are positioned at the centre of the opposite long sides of the table. The post-condition is the protocol handshake has been completed. In particular, both
+**7. PrepareToMoveTable** : The pre-condition is that the robots are positioned at the centre of the opposite long sides of the table. The post-condition is the protocol handshake has been completed. In particular, both
 robots have sent and received a ReadyToLift message.
