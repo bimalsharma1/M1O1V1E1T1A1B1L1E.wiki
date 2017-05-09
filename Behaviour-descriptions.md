@@ -4,8 +4,10 @@
 
 **PRE-CONDITION:** 
 
+None
+
 **POST-CONDITION:** 
-- A leader is elected. 
+
 
 **DESCRIPTION**
 
