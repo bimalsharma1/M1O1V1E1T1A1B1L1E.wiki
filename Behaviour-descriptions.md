@@ -3,8 +3,6 @@
 **A.TeamBehaviour**
 
 **PRE-CONDITION:** 
-- 
-
 
 **POST-CONDITION:** 
 - A leader is elected. 
