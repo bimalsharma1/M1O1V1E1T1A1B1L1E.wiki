@@ -11,7 +11,7 @@ None
 
 **DESCRIPTION**
 
-A handshake is made between the two robots. Each robot sends a message of its existence to the other robot. The robot that is closest to the table is elected the leader. The other robot that is not the leader moves away from the table and the leader. The second robot sends a _movedAway messsage to the leader confirming that the way has been cleared for the leader to move to the table. Upon receiving the _movedAway message from the other robot, the leader aligns itself to the table. After the leader has aligned itself to the table, a message is sent to the other robot confirming its status. When the other robot receives this message, it aligns itself to the opposite side. 
+A handshake is made between the two robots. Each robot sends a message of its existence to the other robot. The robot that is closest to the table is elected the leader. The other robot that is not the leader moves away from the table and the leader. The second robot sends a <em>movedAway</em> messsage to the leader confirming that the way has been cleared for the leader to move to the table. Upon receiving the <em>movedAway</em> message from the other robot, the leader aligns itself to the table. After the leader has aligned itself to the table, a message is sent to the other robot confirming its status. When the other robot receives this message, it aligns itself to the opposite side. 
 
 
 **MoveAwayFromObject**
