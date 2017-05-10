@@ -22,6 +22,8 @@ A handshake is made between the two robots. Each robot sends a message of its ex
 **POST-CONDITION:** 
 - Robot has move away from obstacle
 
+**DESCRIPTION** 
+The robot check the direction of the object. Once the direction of the object if found, the robot turns and walks away from the object.
 
 **1. AlignToOtherSideOfTable**
 
