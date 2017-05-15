@@ -1,29 +1,48 @@
 **Behaviours**
 
-**A.TeamBehaviour**
+**A.ElectLeader**
 
 **PRE-CONDITION:** 
 
-None
+Robot is connected to a network
 
 **POST-CONDITION:** 
 
+Failure if no timely reply from another robot.
+Otherwise this robot and another robot have formed a pair.
 
 **DESCRIPTION**
+
+Robot broadcasts a message to determine if there is another robot alive in the room.
+If another robot replies, the two robots exchange messages to make a pair first robot, second robot.
 
 A handshake is made between the two robots. Each robot sends a message of its existence to the other robot. The robot that is closest to the table is elected the leader. The other robot that is not the leader moves away from the table and the leader. The second robot sends a <em>movedAway</em> messsage to the leader confirming that the way has been cleared for the leader to move to the table. Upon receiving the <em>movedAway</em> message from the other robot, the leader aligns itself to the table. After the leader has aligned itself to the table, a message is sent to the other robot confirming its status. When the other robot receives this message, it aligns itself to the opposite side. 
 
 
-**MoveAwayFromObject**
+**Behaviour RunAway**
 
 **PRE-CONDITION:** 
-- Obstacle object exists
+
+Robot is anywhere in the room
 
 **POST-CONDITION:** 
-- Robot has move away from obstacle
+
+Robot has made a U-turn and moved away for t seconds.
 
 **DESCRIPTION** 
-The robot check the direction of the object. Once the direction of the object if found, the robot turns and walks away from the object.
+Robot makes a U-turn and moves away in that direction for t seconds avoiding obstacles
+
+**GetOutOfTheWay**
+
+**PRE-CONDITION:** 
+- Robot is the second robot of a pair
+
+**POST-CONDITION:** 
+- Robot is away from the table.
+
+**DESCRIPTION** 
+Robot looks for the table and moves away from it if it is close to the table.
+The robot checks the direction of the object. Once the direction of the object if found, the robot turns and walks away from the object.
 
 **1. AlignToOtherSideOfTable**
 
