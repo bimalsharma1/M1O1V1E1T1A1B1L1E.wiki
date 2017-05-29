@@ -48,16 +48,17 @@ The robot checks the direction of the object. Once the direction of the object i
 **4. AlignToOtherSideOfTable**
 
 **PRE-CONDITION:** 
- - Both robots are on the same side of the table
- - each robot finds the other robot when it scans for objects. Each robot stores whether the other robot was seen on the left, right or centre.
+
+-The leader has aligned close to the longer edge of the table.
+
+-The leader has given the ready to lift message.
 
 **POST-CONDITION:**  
- - The leader and the other robot are on opposite sides of the table.
+ - The other robot has aligned to the v corner of the side of the table that is opposite to the leader.
 
 **Description**
 
-The two robots look around until they find the table. Once the table is found, each robot calculates its distance to the table. The robot closest to the table becomes the leader. Once the leader has been selected, the robot that is not the leader looks around for the position of the leader by looking left, right and spinning around.
-The other robot waits for the READY TO MOVE signal from the leader to move to the other side of the table. The leader sends the READY TO MOVE signal when it has aligned close to the edge of the table. Upon receiving this message, the other robot navigates to the opposite side of the leader to the other side of the table. 
+The other robot find the leader and the table when it scans for objects. The other robot moves to the opposite side corner of the table to the leader.
 
 **5. LookForTable** : There are no pre-conditions for this behaviour. The post-conditions are
 - the robot has stopped.
