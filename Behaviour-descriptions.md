@@ -58,7 +58,7 @@ The robot checks the direction of the object. Once the direction of the object i
 
 **Description**
 
-The other robot find the leader and the table when it scans for objects. The other robot moves to the opposite side corner of the table to the leader.
+The other robot finds the leader and the table when it scans for objects. The other robot moves to the opposite side corner of the table to the leader.
 
 **5. LookForTable** : There are no pre-conditions for this behaviour. The post-conditions are
 - the robot has stopped.
