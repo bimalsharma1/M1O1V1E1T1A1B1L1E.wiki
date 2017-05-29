@@ -78,6 +78,8 @@ Pre-condition: Robot is aligned at the longer edge of the table.
 
 Post-Condition: Robot is aligned in the centre of the longer edge of the table.
 
+Description: The robot looks left and right to determine its position at the table. It then moves sideways on either side until it adjusts to the middle of the longer edge of the table.
+
 **9. GoToOppositeSideOfTable** : The pre-conditions are
 - the table is in the eld of view of the robot.
 - Robot 1 is positioned at a long side of the table.
